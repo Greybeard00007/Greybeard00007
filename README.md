@@ -41,4 +41,4 @@ An agent that reads a synthetic kick scenario, gets every number it needs from `
 
 ---
 
-**Contact:** Kirk Keel · [kirk.keel@mail.com](mailto:kirk.keel@mail.com) · GitHub [@Greybeard00007](https://github.com/Greybeard00007)
+**Contact:** Kirk Keel · [kirk.keel@mail.com](mailto:kirk.keel@mail.com) · [LinkedIn](https://www.linkedin.com/in/kirk-keel) · GitHub [@Greybeard00007](https://github.com/Greybeard00007)
