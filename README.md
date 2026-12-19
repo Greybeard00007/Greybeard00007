@@ -1,3 +1,9 @@
+# Kirk Keel
+
+**Well control specialist building verifiable engineering software, and the AI layer that sits on top of it.**
+
+Senior Well Control Specialist with a major oilfield service company · Certified Well Control Instructor · 25+ years in drilling, completions and well intervention, land and offshore, surface and subsea BOPs, conventional and MPD.
+
 ## Flagship project
 
 **[Wells Suite](https://wells.kirkkeel.com)** · live demo (use the demo login button on the page)
@@ -7,12 +13,6 @@ A web platform for designing wells, running drilling and well-control calculatio
 **How it's built:** tested CI/CD (GitHub Actions → GHCR → auto-deploy), deterministic calculation engines, an AI Co-Pilot, and a safe public demo account.
 
 ---
-
-# Kirk Keel
-
-**Well control specialist building verifiable engineering software, and the AI layer that sits on top of it.**
-
-Senior Well Control Specialist with a major oilfield service company · Certified Well Control Instructor · 25+ years in drilling, completions and well intervention, land and offshore, surface and subsea BOPs, conventional and MPD.
 
 ### The principle behind this work
 
