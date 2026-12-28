@@ -8,6 +8,10 @@
 
 A web platform for designing wells, running drilling and well-control calculations, and tracking well control equipment and crew certifications across a rig fleet.
 
+<a href="https://youtu.be/l5hdHfPLvos"><img src="https://img.youtube.com/vi/l5hdHfPLvos/maxresdefault.jpg" alt="Watch the 2-minute Wells Suite demo on YouTube" width="640"></a>
+
+*2-minute demo: one platform for well planning, operations tracking and well control assurance*
+
 **How it's built:** tested CI/CD (GitHub Actions → GHCR → auto-deploy), deterministic calculation engines, guarded AI document extraction, and a safe public demo account.
 
 ---
