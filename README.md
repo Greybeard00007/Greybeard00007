@@ -45,4 +45,4 @@ Senior Well Control Specialist with a major oilfield service company · Certifie
 
 ---
 
-**Contact:** Kirk Keel · [kirk.david.keel@gmail.com](mailto:kirk.david.keel@gmail.com) · GitHub [@Greybeard00007](https://github.com/Greybeard00007)
+**Contact:** Kirk Keel · [kirk.david.keel@gmail.com](mailto:kirk.david.keel@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kirk-keel) · GitHub [@Greybeard00007](https://github.com/Greybeard00007)
